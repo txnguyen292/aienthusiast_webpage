@@ -87,7 +87,7 @@ def _create_index_head(
 
 # Create the app
 app = rx.App(
-    stylesheets=["/styles.css"],
+    stylesheets=["/styles-ai-forward.css"],
 )
 
 # Add pages
