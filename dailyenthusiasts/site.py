@@ -6,32 +6,24 @@ from datetime import date
 SITE_CONTENT = {
     "brand": "Daily Enthusiasts Consulting",
     "tagline": "AI Strategy Consultant",
-    "headline": "Translate AI potential into measurable business outcomes.",
+    "headline": "Translate AI Potential into Measurable Business Outcomes",
     "subhead": (
-        "I partner with founders and product leaders to design, prototype, and launch AI solutions that deliver value fast."
+        "AI strategy consultant helping companies turn exploration into production systems. "
+        "Previously delivered AI initiatives at Uber, Dropbox, Elevance Health, and UnitedHealth Group."
     ),
-    "cta_label": "Book a consultation",
+    "cta_label": "Get in touch",
     "contact": {
         "email": {
             "label": "Email",
             "value": "hello@dailyenthusiasts.com",
             "href": "mailto:hello@dailyenthusiasts.com",
         },
-        "linkedin": {
-            "label": "LinkedIn",
-            "value": "linkedin.com/in/yourprofile",
-            "href": "https://www.linkedin.com/in/yourprofile",
-        },
-        "calendly": {
-            "label": "Calendly",
-            "value": "Book a 30-minute intro call",
-            "href": "https://calendly.com/yourname/intro-call",
-        },
     },
     "wins": [
-        "Launched an AI-powered insights dashboard for a SaaS startup",
-        "Reduced manual review by 70% with tailored LLM automation",
-        "Trained executive teams on responsible AI adoption",
+        "Led AI prototype → production pipeline for Fortune 15 healthcare platform",
+        "Designed ML evaluation framework for mobility tech at Uber",
+        "Architected GenAI integration strategy for enterprise SaaS platform",
+        "Built responsible AI governance for healthcare data products (300M+ members)",
     ],
     "footer_year": date.today().year,
 }

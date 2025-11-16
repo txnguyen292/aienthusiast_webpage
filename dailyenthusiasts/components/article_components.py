@@ -148,10 +148,10 @@ def _create_article_link(slug: str) -> rx.Component:
 def _create_articles_header() -> rx.Component:
     """Create articles section header."""
     return rx.box(
-        rx.heading("Latest Articles", as_="h2", id="articles-heading"),
+        rx.heading("Articles", as_="h2", id="articles-heading"),
         rx.text(
-            "Explore how I approach AI strategy, product design, "
-            "and practical implementation."
+            "Technical guides on AI strategy, evaluation frameworks, "
+            "and production implementation—with code examples you can try."
         ),
         class_name="section__header",
     )
@@ -185,23 +185,15 @@ def _get_icon_svg(icon_name: str) -> str:
         str: SVG markup
     """
     icons = {
-        "medium": """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="20" height="20" role="img" aria-hidden="true">
-  <rect width="64" height="64" rx="12" fill="#111"/>
-  <path fill="#fff" d="M19.2 47H14V17h6l11.6 26.7L43.2 17H50v30h-5.6V26.6L36 47h-4.2L19.2 26.2z"/>
+        "medium": """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" role="img" aria-hidden="true">
+  <path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/>
 </svg>""",
-        "colab": """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="20" height="20" role="img" aria-hidden="true">
-  <defs>
-    <linearGradient id="colab-gradient" x1="0%" y1="50%" x2="100%" y2="50%">
-      <stop offset="0%" stop-color="#ffb300"/>
-      <stop offset="50%" stop-color="#ffb300"/>
-      <stop offset="50%" stop-color="#f57c00"/>
-      <stop offset="100%" stop-color="#f57c00"/>
-    </linearGradient>
-  </defs>
-  <g fill="url(#colab-gradient)" transform="rotate(180 32 32)">
-    <path d="M18.5 8C11.1 8 5 14.1 5 21.5v21c0 7.4 6.1 13.5 13.5 13.5S32 49.9 32 42.5v-21C32 14.1 25.9 8 18.5 8Zm0 10c2 0 3.5 1.5 3.5 3.5v21c0 2-1.5 3.5-3.5 3.5S15 44.5 15 42.5v-21C15 19.5 16.5 18 18.5 18Z"/>
-    <path d="M45.5 8C52.9 8 59 14.1 59 21.5v21c0 7.4-6.1 13.5-13.5 13.5S32 49.9 32 42.5v-2.75h10V42.5c0 2 1.5 3.5 3.5 3.5s3.5-1.5 3.5-3.5v-21c0-2-1.5-3.5-3.5-3.5S42 19.5 42 21.5V24H32v-2.5C32 14.1 38.1 8 45.5 8Z"/>
-  </g>
+        "colab": """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" role="img" aria-hidden="true">
+  <path fill="#F9AB00" d="M4.54 9.46L2.19 7.1a6.93 6.93 0 000 9.79l2.36-2.36a3.59 3.59 0 010-5.07z"/>
+  <path fill="#E37400" d="M14.54 14.54l2.36 2.36a6.93 6.93 0 000-9.79l-2.36 2.36a3.59 3.59 0 010 5.07z"/>
+  <path fill="#F9AB00" d="M9.46 4.54L7.1 2.19a6.93 6.93 0 00-9.79 0l2.36 2.36a3.59 3.59 0 015.07 0z"/>
+  <path fill="#E37400" d="M14.54 9.46l2.36-2.36a6.93 6.93 0 019.79 0l-2.36 2.36a3.59 3.59 0 00-5.07 0z"/>
+  <circle cx="12" cy="12" r="1.5" fill="#F9AB00"/>
 </svg>""",
     }
     return icons.get(icon_name, "")
@@ -298,7 +290,7 @@ def _create_external_links_section() -> rx.Component:
         ArticleState.article_external_links.length() > 0,
         rx.box(
             rx.heading(
-                "Related Resources",
+                "Try It Yourself",
                 as_="h3",
                 margin_bottom="1rem"
             ),
